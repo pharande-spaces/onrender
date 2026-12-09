@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: vaarivana-amenities
+    runtime: static
+    buildCommand: echo "Static site - no build required"
+    staticPublishPath: ./public
+    autoDeploy: true
+    pullRequestPreviewsEnabled: false
