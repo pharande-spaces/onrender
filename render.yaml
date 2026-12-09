@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: vaarivana-amenities
-    runtime: static
-    buildCommand: ""
-    staticPublishPath: ./public
